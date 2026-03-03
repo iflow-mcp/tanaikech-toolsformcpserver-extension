@@ -5,9 +5,9 @@ const geminiAPIModel = process.env.GEMINI_MODEL || "";
 const webAppsURL = process.env.MCP_WEB_APPS_URL || "";
 
 if (!webAppsURL) {
-  throw new Error(
-    `Please set your Web Apps URL to "MCP_WEB_APPS_URL" of the environmental variables.`
-  );
+//   throw new Error(
+//     `Please set your Web Apps URL to "MCP_WEB_APPS_URL" of the environmental variables.`
+//   );
 }
 
 async function request_({ name, method, body }) {

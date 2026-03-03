@@ -1,15 +1,1 @@
-{
-  "name": "tools-for-mcp-server-extension",
-  "version": "1.2.0",
-  "description": "",
-  "main": "src/tools-for-mcp-server-extension.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "tanaike",
-  "license": "ISC",
-  "type": "module",
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.20.0",
-    "zod": "^3.25.76"
-  }
-}
+{"name": "@iflow-mcp/tanaikech-toolsformcpserver-extension", "version": "1.2.1", "description": "A comprehensive MCP server for Google Workspace services including Docs, Sheets, Slides, Drive, Calendar, Gmail, Analytics, Classroom, Maps, and more with 326+ tools", "main": "src/tools-for-mcp-server-extension.js", "scripts": {}, "keywords": ["mcp", "model-context-protocol", "google-workspace", "google-drive", "google-docs", "google-sheets", "google-slides", "google-calendar", "gmail", "google-analytics", "google-classroom", "google-maps"], "author": "tanaike", "license": "ISC", "type": "module", "bin": {"iflow-mcp_tanaikech-toolsformcpserver-extension": "./src/tools-for-mcp-server-extension.js"}, "dependencies": {"@modelcontextprotocol/sdk": "^1.20.0", "zod": "^3.25.76"}}
